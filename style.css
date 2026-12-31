@@ -78,3 +78,22 @@ footer {
 #song .before {
   margin-top: 12px;
 }
+nav {
+  margin-bottom: 48px;
+}
+
+nav a {
+  color: #666666;
+  text-decoration: none;
+  margin-right: 24px;
+  padding-bottom: 4px;
+}
+
+nav a:hover {
+  color: #C8442F;
+}
+
+nav .here {
+  color: #222222;
+  border-bottom: 2px solid #C8442F;
+}
