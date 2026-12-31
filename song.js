@@ -1,5 +1,5 @@
 const USER = "TARPwarrior";
-const KEY = "PASTE-YOUR-API-KEY-HERE";
+const KEY = "28e40e4123a2ec2a0b463194862f789c";
 
 const box = document.getElementById("song");
 const address = "https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks"
