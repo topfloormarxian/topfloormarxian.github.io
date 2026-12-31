@@ -50,3 +50,31 @@ footer {
   color: #666666;
   font-size: 14px;
 }
+#song {
+  margin-top: 56px;
+  font-size: 15px;
+}
+
+#song a {
+  color: #222222;
+  text-decoration: none;
+}
+
+#song img {
+  display: block;
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+#song .label {
+  color: #666666;
+  font-size: 13px;
+}
+
+#song .title {
+  font-weight: bold;
+}
+
+#song .before {
+  margin-top: 12px;
+}
