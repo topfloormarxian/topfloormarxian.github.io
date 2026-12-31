@@ -82,6 +82,25 @@ nav .here {
   text-decoration: none;
 }
 
+/* charts on a project's own page */
+.chart {
+  margin: 28px 0 32px;
+}
+
+.chart img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  border: 1px solid #DDDDDD;
+}
+
+.chart figcaption {
+  margin-top: 8px;
+  color: #666666;
+  font-size: 14px;
+}
+
 /* music */
 #song {
   margin-top: 56px;
