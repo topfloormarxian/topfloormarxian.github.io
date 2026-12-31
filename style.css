@@ -1,3 +1,4 @@
+/* basics */
 body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   color: #222222;
@@ -7,14 +8,19 @@ body {
   padding: 64px 24px;
 }
 
+h1, h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+}
+
 h1 {
-  font-size: 32px;
+  font-size: 40px;
   margin: 0 0 8px;
 }
 
 h2 {
   font-size: 20px;
-  margin: 20px 0 4px;
+  margin: 56px 0 12px;
 }
 
 p {
@@ -22,22 +28,8 @@ p {
 }
 
 a {
-  color: #C8442F;
-}
-
-.project {
-  margin-top: 56px;
-}
-
-.project img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid #DDDDDD;
-}
-
-.project img:hover {
-  opacity: 0.85;
+  color: #222222;
+  text-underline-offset: 3px;
 }
 
 .note {
@@ -50,13 +42,53 @@ footer {
   color: #666666;
   font-size: 14px;
 }
+
+/* menu */
+nav a {
+  color: #666666;
+  text-decoration: none;
+  margin-right: 24px;
+  padding-bottom: 4px;
+}
+
+nav a:hover {
+  color: #222222;
+}
+
+nav .here {
+  color: #222222;
+  border-bottom: 2px solid #222222;
+}
+
+/* projects */
+.project img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  border: 1px solid #DDDDDD;
+}
+
+.project img:hover {
+  opacity: 0.85;
+}
+
+.project h2 {
+  margin: 16px 0 8px;
+  line-height: 1.25;
+}
+
+.project h2 a {
+  text-decoration: none;
+}
+
+/* music */
 #song {
   margin-top: 56px;
   font-size: 15px;
 }
 
 #song a {
-  color: #222222;
   text-decoration: none;
 }
 
@@ -78,30 +110,78 @@ footer {
 #song .before {
   margin-top: 12px;
 }
-nav {
-  margin-bottom: 48px;
+
+/* computers: menu on the left, two crossing lines */
+@media (min-width: 800px) {
+  body {
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: max(184px, calc(50% - 340px));
+    border-left: 4px solid #222222;
+  }
+
+  body::after {
+    content: "";
+    position: absolute;
+    top: 140px;
+    left: 0;
+    right: 0;
+    border-top: 4px solid #222222;
+  }
+
+  body > * {
+    grid-column: 2;
+  }
+
+  h1 {
+    margin-bottom: 70px;
+    line-height: 46px;
+  }
+
+  body > nav {
+    grid-column: 1;
+    grid-row: 2 / span 30;
+    align-self: start;
+    position: sticky;
+    top: 64px;
+  }
+
+  nav a {
+    display: table;
+    margin: 0 0 14px;
+    padding-bottom: 2px;
+    font-size: 18px;
+  }
+
+  .project {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 32px;
+    margin-bottom: 56px;
+  }
+
+  .project h2 {
+    margin-top: 0;
+  }
 }
 
-nav a {
-  color: #666666;
-  text-decoration: none;
-  margin-right: 24px;
-  padding-bottom: 4px;
-}
+/* phones: menu across the top, one line under it */
+@media (max-width: 799px) {
+  nav {
+    border-bottom: 4px solid #222222;
+    padding: 0 24px 20px;
+    margin: 0 -24px 32px;
+  }
 
-nav a:hover {
-  color: #C8442F;
-}
-
-nav .here {
-  color: #222222;
-  border-bottom: 2px solid #C8442F;
-}
-h1, h2 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: normal;
-}
-
-h1 {
-  font-size: 40px;
+  .project {
+    margin-bottom: 48px;
+  }
 }
